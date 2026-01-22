@@ -23,7 +23,8 @@ import { desktopLoggedOutItemsDataShape } from './DesktopLoggedOutItems';
 import { desktopHeaderMainOrSecondaryMenuDataShape } from './DesktopHeaderMainOrSecondaryMenu';
 import { desktopUserMenuDataShape } from './DesktopHeaderUserMenu';
 import messages from '../Header.messages';
-import logoDark from '../assets/logo-dark.png';
+import logoDark from '../assets/logo-light..svg';
+import logolight from '../assets/logo.svg';
 var DesktopHeader = function DesktopHeader(_ref) {
   var mainMenu = _ref.mainMenu,
     secondaryMenu = _ref.secondaryMenu,
@@ -302,7 +303,7 @@ var DesktopHeader = function DesktopHeader(_ref) {
     if (sidebarCollapsed) {
       return logo || 'https://page.gensparksite.com/v1/base64_upload/54d382973dd8c88b434a48567fa6c866';
     }
-    return logo || (darkMode ? logoDark : logoDark);
+    return logo || (darkMode ? logolight : logoDark);
   };
   var buildCorrectMenu = function buildCorrectMenu() {
     var baseUrl = getConfig().LMS_BASE_URL;

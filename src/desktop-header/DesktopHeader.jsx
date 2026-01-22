@@ -7,7 +7,8 @@ import { desktopLoggedOutItemsDataShape } from './DesktopLoggedOutItems';
 import { desktopHeaderMainOrSecondaryMenuDataShape } from './DesktopHeaderMainOrSecondaryMenu';
 import { desktopUserMenuDataShape } from './DesktopHeaderUserMenu';
 import messages from '../Header.messages';
-import logoDark from '../assets/logo-dark.png';
+import logoDark from '../assets/logo-light..svg';
+import logolight from '../assets/logo.svg';
 
 
 const DesktopHeader = ({
@@ -260,7 +261,7 @@ const DesktopHeader = ({
     return (
       logo ||
       (darkMode
-        ? logoDark
+        ? logolight
         : logoDark)
     );
   };
